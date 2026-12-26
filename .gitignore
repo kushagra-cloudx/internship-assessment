@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# SQLite databases created at runtime
+*.db
+*.sqlite
+*.sqlite3
+
+# App data files
+python-basic/13-final-assessment/todo_cli/tasks.json
+python-basic/13-final-assessment/bank_management_system/bank_data.json
+
+# File-handling demo output
+python-basic/06-file-handling/output/
+python-basic/05-error-handling/errors.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
