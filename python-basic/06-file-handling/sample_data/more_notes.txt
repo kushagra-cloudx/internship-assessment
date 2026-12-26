@@ -1,0 +1,3 @@
+This is the second sample file.
+Merge it with the first file.
+Keep a backup before you edit anything.

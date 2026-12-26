@@ -1,0 +1,5 @@
+Python is easy to read.
+Practice file handling every day.
+Python lists and files work well together.
+Keep notes short and clear.
+File handling is a useful skill.
